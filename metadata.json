@@ -1,0 +1,6 @@
+{
+  "name": "Pulse Guard",
+  "description": "Personal heart rate wellness monitoring dashboard with live simulation, reading history, and emergency contact alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
